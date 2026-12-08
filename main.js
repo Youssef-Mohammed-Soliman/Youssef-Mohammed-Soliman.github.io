@@ -18,7 +18,7 @@ const lb = document.getElementById("lightbox");
 const lbImg = document.getElementById("lightbox-img");
 const lbCaption = document.getElementById("lightbox-caption");
 
-document.querySelectorAll(".project-img-wrap").forEach((wrap) => {
+document.querySelectorAll(".project-img-wrap, .cert-img-wrap").forEach((wrap) => {
   wrap.addEventListener("click", () => {
     const img = wrap.querySelector("img");
     lbImg.src = img.src;
